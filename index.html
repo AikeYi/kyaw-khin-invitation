@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr Kyaw Zeya &amp; Dr Khin Sandar Win — မင်္ဂလာဦးဆွမ်းကပ်အလှူ</title>
+
+  <!-- Google Fonts: Great Vibes, Cormorant Garamond, Noto Sans Myanmar -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Noto+Sans+Myanmar:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF5EB',
+            cream: '#F6EFE2',
+            parchment: '#F3EAD8',
+            gold: '#A8843C',
+            goldLight: '#C5A255',
+            taupe: '#5A4A3A',
+            crimson: '#6E1018',
+            maroonDeep: '#4A080D',
+          },
+          fontFamily: {
+            script: ['"Great Vibes"', 'cursive'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            mm: ['"Noto Sans Myanmar"', '"Cormorant Garamond"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-ivory: #faf5eb;
+      --parchment: #f3ead8;
+      --gold: #a8843c;
+      --gold-light: #c5a255;
+      --taupe: #5a4a3a;
+      --crimson: #6e1018;
+      --maroon-deep: #4a080d;
+    }
+
+    body {
+      background-color: var(--bg-ivory);
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(255, 252, 246, 0.9) 0%, transparent 50%),
+        radial-gradient(circle at 82% 72%, rgba(243, 234, 216, 0.65) 0%, transparent 58%);
+      color: var(--taupe);
+    }
+
+    /* Tactile parchment card surface */
+    .parchment-surface {
+      background-color: var(--parchment);
+      background-image:
+        radial-gradient(ellipse at 25% 18%, rgba(255, 251, 244, 0.78) 0%, transparent 62%),
+        radial-gradient(ellipse at 78% 82%, rgba(224, 207, 178, 0.42) 0%, transparent 60%),
+        repeating-linear-gradient(
+          0deg,
+          rgba(168, 132, 60, 0.02) 0px,
+          rgba(168, 132, 60, 0.02) 1px,
+          transparent 1px,
+          transparent 4px
+        );
+      box-shadow: 0 18px 42px -24px rgba(74, 8, 13, 0.24);
+    }
+
+    .torn-edge-top,
+    .torn-edge-bottom {
+      display: block;
+      width: 100%;
+      height: 18px;
+      pointer-events: none;
+    }
+
+    /* 3D organic burgundy/crimson wax seal */
+    .wax-seal-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 32% 28%, #931d26 0%, #6e1018 48%, #4a080d 88%, #340408 100%);
+      border-radius: 47% 53% 49% 51% / 52% 48% 53% 47%;
+      box-shadow:
+        0 14px 26px -6px rgba(52, 4, 8, 0.56),
+        0 4px 10px rgba(74, 8, 13, 0.35),
+        inset 0 2px 4px rgba(255, 198, 198, 0.35),
+        inset 0 -5px 10px rgba(28, 2, 5, 0.78);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+
+    .wax-seal-btn::before {
+      content: '';
+      position: absolute;
+      inset: -5px;
+      border-radius: 53% 47% 52% 48% / 48% 53% 47% 52%;
+      background: radial-gradient(circle at 30% 25%, #861820 0%, #5a0b11 65%, #3a0408 100%);
+      z-index: -1;
+      box-shadow:
+        inset 0 2px 3px rgba(255, 208, 208, 0.25),
+        inset 0 -3px 6px rgba(22, 2, 4, 0.72),
+        0 10px 20px rgba(45, 5, 8, 0.35);
+    }
+
+    .wax-seal-inner-ring {
+      border: 1.5px solid rgba(197, 162, 85, 0.78);
+      box-shadow:
+        inset 0 2px 5px rgba(32, 3, 6, 0.65),
+        0 1px 1px rgba(255, 214, 214, 0.25);
+    }
+
+    .gold-emboss-text {
+      background: linear-gradient(145deg, #edd395 0%, #c5a255 45%, #f3dca3 72%, #a8843c 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 1px 1px rgba(35, 3, 6, 0.85));
+    }
+
+    /* 3D Envelope folding planes */
+    .envelope-shell {
+      background: linear-gradient(155deg, #faf5eb 0%, #f1e6d2 55%, #e8d8be 100%);
+      box-shadow:
+        0 28px 65px -18px rgba(78, 56, 36, 0.35),
+        0 0 0 1px rgba(168, 132, 60, 0.3),
+        inset 0 0 42px rgba(255, 252, 246, 0.72);
+    }
+
+    .env-flap-left {
+      clip-path: polygon(0 0, 51% 50%, 0 100%);
+      background: linear-gradient(105deg, #f7efe2 0%, #ecdec8 100%);
+      filter: drop-shadow(2px 0 6px rgba(90, 68, 44, 0.14));
+    }
+
+    .env-flap-right {
+      clip-path: polygon(100% 0, 49% 50%, 100% 100%);
+      background: linear-gradient(255deg, #f7efe2 0%, #ecdec8 100%);
+      filter: drop-shadow(-2px 0 6px rgba(90, 68, 44, 0.14));
+    }
+    /* Classical architectural archway hero frame with hero-bg.png support */
+    .hero-arch-card {
+      min-height: 100svh;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+      background-color: #faf5eb;
+      background-image:
+        url('hero-bg.jpg'),
+        linear-gradient(180deg, #faf5eb 0%, #f5ebd8 55%, #efe4ce 100%);
+      background-size: cover, cover;
+      background-position: center bottom, center center;
+      background-repeat: no-repeat, no-repeat;
+      box-shadow:
+        0 22px 48px -26px rgba(74, 8, 13, 0.28),
+        inset 0 0 0 1px rgba(168, 132, 60, 0.28);
+    }
+
+    .hero-text-shadow {
+      text-shadow: 0 2px 12px rgba(250, 245, 235, 0.95), 0 0 20px rgba(250, 245, 235, 0.85);
+    }
+
+    /* Scroll reveal animations */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(22px);
+      transition:
+        opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+      transition-delay: var(--reveal-delay, 0ms);
+      will-change: opacity, transform;
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+
+    .chevron-float {
+      animation: gentleFloat 2.3s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="font-serif antialiased selection:bg-crimson selection:text-ivory overflow-x-hidden">
+  <!-- =====================================================================
+       1. INTERACTIVE 3D ENVELOPE COVER OVERLAY
+       ===================================================================== -->
+  <div
+    id="envelope-stage"
+    role="region"
+    aria-label="Interactive Wedding Envelope"
+    class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-ivory px-4 py-6 transition-all duration-700 ease-out"
+  >
+    <button
+      id="envelope-trigger"
+      type="button"
+      aria-label="Tap to open wedding invitation"
+      class="group relative w-full max-w-[360px] sm:max-w-[390px] aspect-[9/15.2] max-h-[88vh] cursor-pointer rounded-sm envelope-shell focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+      style="perspective: 1400px;"
+    >
+      <!-- Inner card preview revealed as flap opens -->
+      <div
+        class="absolute inset-x-4 top-5 bottom-5 flex flex-col items-center justify-start rounded-sm bg-parchment pt-10 px-6 text-center shadow-inner"
+      >
+        <p class="font-mm text-sm text-gold">မင်္ဂလာဦးဆွမ်းကပ်အလှူ</p>
+        <p class="mt-1 font-script text-3xl text-gold">Dr Kyaw Zeya &amp; Dr Khin Sandar Win</p>
+        <p class="mt-1 text-xs uppercase tracking-[0.22em] text-taupe/75">27.2.2027</p>
+      </div>
+
+      <!-- Left & Right Triangular Folds -->
+      <div class="pointer-events-none absolute inset-0 z-10 env-flap-left"></div>
+      <div class="pointer-events-none absolute inset-0 z-10 env-flap-right"></div>
+
+      <!-- Embossed Botanical Vine & Blossom Borders -->
+      <svg
+        class="pointer-events-none absolute inset-0 z-20 h-full w-full"
+        viewBox="0 0 360 610"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <defs>
+          <filter id="emboss-relief" x="-15%" y="-15%" width="130%" height="130%">
+            <feDropShadow dx="-1" dy="-1" stdDeviation="0.9" flood-color="#FFFFFF" flood-opacity="0.95" />
+            <feDropShadow dx="1.2" dy="1.4" stdDeviation="1.1" flood-color="#B9A386" flood-opacity="0.58" />
+          </filter>
+        </defs>
+
+        <!-- Left Botanical Vine -->
+        <g filter="url(#emboss-relief)" stroke="#EDE1CE" stroke-width="1.35" fill="#F4EBDD">
+          <path d="M52 555 C 62 460, 44 375, 58 295 C 70 220, 50 140, 88 68" fill="none" stroke-width="1.6" />
+          <path d="M74 525 C 88 465, 82 415, 96 365" fill="none" />
+          <path d="M84 225 C 96 175, 94 125, 118 82" fill="none" />
+          <path d="M56 500 C 38 492, 32 478, 46 472 C 56 478, 58 490, 56 500 Z" />
+          <path d="M58 475 C 74 466, 82 452, 70 446 C 60 452, 56 464, 58 475 Z" />
+          <path d="M52 420 C 32 412, 26 396, 40 390 C 50 396, 54 410, 52 420 Z" />
+          <path d="M55 392 C 74 384, 80 370, 68 364 C 58 370, 54 382, 55 392 Z" />
+          <path d="M54 335 C 34 328, 28 312, 42 306 C 52 312, 55 324, 54 335 Z" />
+          <path d="M62 262 C 42 254, 36 238, 50 232 C 60 238, 63 250, 62 262 Z" />
+          <path d="M64 235 C 82 226, 88 212, 76 206 C 66 212, 62 224, 64 235 Z" />
+          <path d="M66 175 C 46 168, 42 152, 56 146 C 65 152, 68 164, 66 175 Z" />
+          <path d="M76 122 C 94 114, 100 100, 88 94 C 78 100, 74 112, 76 122 Z" />
+          <g transform="translate(55, 362)">
+            <ellipse cx="0" cy="-9" rx="5" ry="8" />
+            <ellipse cx="8.5" cy="-3" rx="5" ry="8" transform="rotate(72 8.5 -3)" />
+            <ellipse cx="5.3" cy="7.5" rx="5" ry="8" transform="rotate(144 5.3 7.5)" />
+            <ellipse cx="-5.3" cy="7.5" rx="5" ry="8" transform="rotate(216 -5.3 7.5)" />
+            <ellipse cx="-8.5" cy="-3" rx="5" ry="8" transform="rotate(288 -8.5 -3)" />
+            <circle cx="0" cy="0" r="3.5" />
+          </g>
+          <g transform="translate(61, 282) scale(0.82)">
+            <ellipse cx="0" cy="-9" rx="5" ry="8" />
+            <ellipse cx="8.5" cy="-3" rx="5" ry="8" transform="rotate(72 8.5 -3)" />
+            <ellipse cx="5.3" cy="7.5" rx="5" ry="8" transform="rotate(144 5.3 7.5)" />
+            <ellipse cx="-5.3" cy="7.5" rx="5" ry="8" transform="rotate(216 -5.3 7.5)" />
+            <ellipse cx="-8.5" cy="-3" rx="5" ry="8" transform="rotate(288 -8.5 -3)" />
+            <circle cx="0" cy="0" r="3.5" />
+          </g>
+        </g>
+
+        <!-- Right Botanical Vine (Mirrored) -->
+        <g filter="url(#emboss-relief)" transform="translate(360, 0) scale(-1, 1)" stroke="#EDE1CE" stroke-width="1.35" fill="#F4EBDD">
+          <path d="M52 555 C 62 460, 44 375, 58 295 C 70 220, 50 140, 88 68" fill="none" stroke-width="1.6" />
+          <path d="M74 525 C 88 465, 82 415, 96 365" fill="none" />
+          <path d="M84 225 C 96 175, 94 125, 118 82" fill="none" />
+          <path d="M56 500 C 38 492, 32 478, 46 472 C 56 478, 58 490, 56 500 Z" />
+          <path d="M58 475 C 74 466, 82 452, 70 446 C 60 452, 56 464, 58 475 Z" />
+          <path d="M52 420 C 32 412, 26 396, 40 390 C 50 396, 54 410, 52 420 Z" />
+          <path d="M55 392 C 74 384, 80 370, 68 364 C 58 370, 54 382, 55 392 Z" />
+          <path d="M54 335 C 34 328, 28 312, 42 306 C 52 312, 55 324, 54 335 Z" />
+          <path d="M62 262 C 42 254, 36 238, 50 232 C 60 238, 63 250, 62 262 Z" />
+          <path d="M64 235 C 82 226, 88 212, 76 206 C 66 212, 62 224, 64 235 Z" />
+          <path d="M66 175 C 46 168, 42 152, 56 146 C 65 152, 68 164, 66 175 Z" />
+          <path d="M76 122 C 94 114, 100 100, 88 94 C 78 100, 74 112, 76 122 Z" />
+          <g transform="translate(55, 362)">
+            <ellipse cx="0" cy="-9" rx="5" ry="8" />
+            <ellipse cx="8.5" cy="-3" rx="5" ry="8" transform="rotate(72 8.5 -3)" />
+            <ellipse cx="5.3" cy="7.5" rx="5" ry="8" transform="rotate(144 5.3 7.5)" />
+            <ellipse cx="-5.3" cy="7.5" rx="5" ry="8" transform="rotate(216 -5.3 7.5)" />
+            <ellipse cx="-8.5" cy="-3" rx="5" ry="8" transform="rotate(288 -8.5 -3)" />
+            <circle cx="0" cy="0" r="3.5" />
+          </g>
+          <g transform="translate(61, 282) scale(0.82)">
+            <ellipse cx="0" cy="-9" rx="5" ry="8" />
+            <ellipse cx="8.5" cy="-3" rx="5" ry="8" transform="rotate(72 8.5 -3)" />
+            <ellipse cx="5.3" cy="7.5" rx="5" ry="8" transform="rotate(144 5.3 7.5)" />
+            <ellipse cx="-5.3" cy="7.5" rx="5" ry="8" transform="rotate(216 -5.3 7.5)" />
+            <ellipse cx="-8.5" cy="-3" rx="5" ry="8" transform="rotate(288 -8.5 -3)" />
+            <circle cx="0" cy="0" r="3.5" />
+          </g>
+        </g>
+      </svg>
+
+      <!-- Bottom Triangular Envelope Fold -->
+      <div class="pointer-events-none absolute inset-0 z-20 env-flap-bottom"></div>
+
+      <!-- Top 3D Triangular Flap -->
+      <div
+        id="envelope-top-flap"
+        class="pointer-events-none absolute inset-0 z-30 env-flap-top"
+        style="transform: rotateX(0deg);"
+      ></div>
+
+      <!-- Centered 3D Burgundy Wax Seal with Gold Script "K & K" -->
+      <div
+        id="envelope-wax-seal"
+        class="absolute left-1/2 top-[49%] z-40 -translate-x-1/2 -translate-y-1/2 transition-all duration-500 ease-out group-hover:scale-105"
+      >
+        <div class="wax-seal-btn h-24 w-24">
+          <div class="wax-seal-inner-ring flex h-[74px] w-[74px] items-center justify-center rounded-full">
+            <span class="gold-emboss-text font-script text-3xl tracking-normal select-none pr-0.5">
+              K<span class="mx-0.5 text-xl">&amp;</span>K
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Prompt: Chevron + TAP TO OPEN -->
+      <div
+        id="envelope-prompt"
+        class="pointer-events-none absolute inset-x-0 bottom-[13%] z-30 flex flex-col items-center text-center transition-opacity duration-300"
+      >
+        <svg
+          class="chevron-float h-4 w-4 text-gold"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M6 15l6-6 6 6" />
+        </svg>
+        <span class="mt-2 text-[11px] font-medium uppercase tracking-[0.34em] text-gold">
+          TAP TO OPEN
+        </span>
+      </div>
+    </button>
+  </div>
+
+  <!-- Top Bar with "Close Envelope · ပြန်ပိတ်မည်" -->
+  <header class="sticky top-0 z-30 border-b border-gold/25 bg-ivory/90 backdrop-blur-sm">
+    <div class="mx-auto flex w-full max-w-lg items-center justify-between px-4 py-2.5">
+      <span class="font-script text-2xl text-gold">K &amp; K</span>
+      <button
+        type="button"
+        data-close-envelope
+        class="inline-flex items-center gap-1.5 rounded-full border border-gold/45 bg-cream/90 px-3.5 py-1.5 text-xs text-taupe transition hover:border-gold hover:bg-parchment active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-gold"
+      >
+        <span>Close Envelope</span>
+        <span class="font-mm text-[11px] text-taupe/75">· ပြန်ပိတ်မည်</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       MAIN SCROLLING INVITATION CONTENT
+       ===================================================================== -->
+  <main class="mx-auto w-full max-w-[480px] px-0 sm:px-0 pt-0 pb-28 space-y-12">
+    <!-- -------------------------------------------------------------------
+         2. TOP HERO PAGE (FULL-VIEWPORT ARCHWAY & SWANS COVER)
+         ------------------------------------------------------------------- -->
+    <section
+      aria-labelledby="hero-cover-title"
+      class="hero-arch-card relative flex w-full flex-col items-center justify-between overflow-hidden rounded-b-[2rem] border-b border-x border-gold/30 px-6"
+    >
+      <!-- Subtle fallback archway border (blends softly if hero-bg.png is absent) -->
+      <div
+        class="pointer-events-none absolute inset-x-4 top-4 bottom-6 rounded-t-[999px] border border-gold/25"
+        aria-hidden="true"
+      ></div>
+
+      <!-- Upper-middle overlaid gold calligraphy typography -->
+      <div class="relative z-10 flex w-full flex-1 flex-col items-center justify-center pt-[16svh] pb-6 text-center">
+        <div class="reveal-item is-visible">
+          <h1
+            id="hero-cover-title"
+            class="hero-text-shadow font-mm text-lg sm:text-xl font-medium tracking-[0.06em] text-gold"
+          >
+            မင်္ဂလာဦးဆွမ်းကပ်အလှူ
+          </h1>
+
+          <p class="hero-text-shadow mt-2.5 font-serif text-2xl sm:text-[26px] tracking-[0.22em] text-gold">
+            27.2.2027
+          </p>
+
+          <div class="mx-auto my-4 flex items-center justify-center gap-3">
+            <span class="h-px w-10 bg-gold/50"></span>
+            <span class="h-1.5 w-1.5 rotate-45 bg-goldLight"></span>
+            <span class="h-px w-10 bg-gold/50"></span>
+          </div>
+
+          <div class="hero-text-shadow space-y-0.5">
+            <p class="font-script text-[44px] sm:text-[54px] leading-[1.12] text-gold">
+              Dr Kyaw Zeya
+            </p>
+            <p class="font-script text-3xl sm:text-4xl leading-none text-goldLight">
+              &amp;
+            </p>
+            <p class="font-script text-[44px] sm:text-[54px] leading-[1.12] text-gold">
+              Dr Khin Sandar Win
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lower-middle "Scroll down" prompt above the swans area -->
+      <div class="relative z-10 flex flex-col items-center pb-[18svh] sm:pb-[20svh] text-center">
+        <span class="hero-text-shadow font-script text-2xl sm:text-3xl text-gold">
+          Scroll down
+        </span>
+        <svg
+          class="chevron-float mt-1 h-4 w-4 text-gold drop-shadow-[0_1px_4px_rgba(250,245,235,0.9)]"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- Inner padding wrapper for remaining sections -->
+    <div class="space-y-12 px-3.5 sm:px-5">
+    <!-- -------------------------------------------------------------------
+         3. SECOND SECTION: INVITATION CARD (TORN-EDGE PARCHMENT)
+         ------------------------------------------------------------------- -->
+    <section aria-labelledby="invitation-heading" class="relative">
+      <svg class="torn-edge-top" viewBox="0 0 600 24" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          d="M0,24 L0,14 L22,10 L45,16 L72,8 L98,15 L125,9 L154,17 L182,7 L212,14 L240,10 L268,18 L298,8 L326,15 L356,9 L385,16 L415,7 L444,14 L475,9 L504,17 L534,8 L562,15 L584,10 L600,14 L600,24 Z"
+          fill="#F3EAD8"
+        />
+      </svg>
+
+      <div class="parchment-surface px-6 sm:px-10 py-11 text-center">
+        <h2
+          id="invitation-heading"
+          class="reveal-item font-script text-4xl sm:text-5xl leading-snug text-gold"
+        >
+          Two hearts, one destiny
+          <span class="mt-1 block text-3xl sm:text-4xl text-gold">
+            A lifetime written in love
+          </span>
+        </h2>
+
+        <div class="reveal-item mx-auto my-6 flex items-center justify-center gap-3" style="--reveal-delay: 90ms;">
+          <span class="h-px w-12 bg-gold/45"></span>
+          <span class="h-1.5 w-1.5 rotate-45 bg-goldLight"></span>
+          <span class="h-px w-12 bg-gold/45"></span>
+        </div>
+
+        <p
+          class="reveal-item mx-auto max-w-sm font-serif text-xl leading-relaxed text-taupe"
+          style="--reveal-delay: 160ms;"
+        >
+          With love and gratitude, we invite you to celebrate our special day with us.
+        </p>
+
+        <p
+          class="reveal-item mx-auto mt-5 max-w-sm font-mm text-sm sm:text-[15px] leading-loose text-taupe/90"
+          style="--reveal-delay: 230ms;"
+        >
+          မင်္ဂလာဦးဆွမ်းကပ် အလှူတော်မင်္ဂလာသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် ဖိတ်ကြားအပ်ပါသည်။
+        </p>
+      </div>
+
+      <svg class="torn-edge-bottom" viewBox="0 0 600 24" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          d="M0,0 L0,10 L26,15 L54,8 L84,16 L112,9 L142,17 L170,8 L200,15 L230,10 L260,18 L290,9 L320,16 L348,8 L378,15 L408,9 L438,17 L468,8 L498,15 L526,10 L556,17 L582,9 L600,13 L600,0 Z"
+          fill="#F3EAD8"
+        />
+      </svg>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         4. SAVE THE DATE & LIVE COUNTDOWN (FEB 27, 2027 10:30 AM GMT)
+         ------------------------------------------------------------------- -->
+    <section aria-labelledby="countdown-heading" class="reveal-item px-2 text-center">
+      <p class="text-xs uppercase tracking-[0.3em] text-gold">Save the Date</p>
+      <p class="mt-2 font-serif text-3xl sm:text-4xl font-medium tracking-wider text-taupe">
+        27.2.2027
+      </p>
+      <p class="mt-1 font-serif text-base italic text-taupe/80">
+        Saturday, February 27, 2027
+      </p>
+
+      <h2 id="countdown-heading" class="mt-7 font-script text-4xl sm:text-5xl text-gold">
+        The Celebration Begins In
+      </h2>
+
+      <div class="mx-auto mt-5 grid max-w-md grid-cols-4 gap-2.5 sm:gap-3.5">
+        <div class="rounded-2xl border border-gold/40 bg-cream/95 px-2 py-3.5 shadow-sm">
+          <div id="cd-days" class="font-serif text-3xl sm:text-4xl font-medium text-taupe">00</div>
+          <div class="mt-1 text-[10px] uppercase tracking-[0.2em] text-gold">Days</div>
+        </div>
+        <div class="rounded-2xl border border-gold/40 bg-cream/95 px-2 py-3.5 shadow-sm">
+          <div id="cd-hours" class="font-serif text-3xl sm:text-4xl font-medium text-taupe">00</div>
+          <div class="mt-1 text-[10px] uppercase tracking-[0.2em] text-gold">Hours</div>
+        </div>
+        <div class="rounded-2xl border border-gold/40 bg-cream/95 px-2 py-3.5 shadow-sm">
+          <div id="cd-minutes" class="font-serif text-3xl sm:text-4xl font-medium text-taupe">00</div>
+          <div class="mt-1 text-[10px] uppercase tracking-[0.2em] text-gold">Minutes</div>
+        </div>
+        <div class="rounded-2xl border border-gold/40 bg-cream/95 px-2 py-3.5 shadow-sm">
+          <div id="cd-seconds" class="font-serif text-3xl sm:text-4xl font-medium text-taupe">00</div>
+          <div class="mt-1 text-[10px] uppercase tracking-[0.2em] text-gold">Seconds</div>
+        </div>
+      </div>
+
+      <p id="countdown-note" class="mt-4 font-serif text-base italic text-taupe/80">
+        10:30 AM GMT · Birmingham Buddhist Vihara
+      </p>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         5. SCHEDULE OF EVENTS (TORN-EDGE TIMELINE CARD)
+         ------------------------------------------------------------------- -->
+    <section aria-labelledby="schedule-heading" class="relative">
+      <svg class="torn-edge-top" viewBox="0 0 600 24" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          d="M0,24 L0,13 L28,8 L56,16 L86,9 L115,17 L146,8 L176,15 L206,9 L236,16 L266,7 L296,15 L326,9 L356,17 L386,8 L416,15 L446,9 L476,16 L506,8 L536,15 L568,9 L600,14 L600,24 Z"
+          fill="#F3EAD8"
+        />
+      </svg>
+
+      <div class="parchment-surface px-5 sm:px-9 py-10">
+        <!-- Heading flanked by gold flourishes -->
+        <div class="reveal-item flex items-center justify-center gap-3 text-center">
+          <svg class="h-5 w-10 shrink-0 text-gold" viewBox="0 0 64 24" fill="none" aria-hidden="true">
+            <path d="M62 12 C 48 12, 44 4, 34 6 C 26 8, 26 18, 34 18 C 40 18, 42 12, 36 11" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+            <path d="M26 12 C 16 12, 12 7, 4 11 C 2 12, 4 15, 8 14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+          </svg>
+          <h2 id="schedule-heading" class="font-script text-4xl sm:text-5xl text-gold">
+            Schedule of Events
+          </h2>
+          <svg class="h-5 w-10 shrink-0 text-gold scale-x-[-1]" viewBox="0 0 64 24" fill="none" aria-hidden="true">
+            <path d="M62 12 C 48 12, 44 4, 34 6 C 26 8, 26 18, 34 18 C 40 18, 42 12, 36 11" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+            <path d="M26 12 C 16 12, 12 7, 4 11 C 2 12, 4 15, 8 14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <!-- Vertical Timeline -->
+        <div class="relative mx-auto mt-9 max-w-md">
+          <div
+            class="pointer-events-none absolute left-[84px] sm:left-[100px] top-4 bottom-4 w-px bg-gold/45"
+            aria-hidden="true"
+          ></div>
+
+          <ol class="space-y-9">
+            <!-- 10:30 AM: Offering of Alms -->
+            <li class="reveal-item relative grid grid-cols-[70px_28px_1fr] sm:grid-cols-[84px_32px_1fr] items-start gap-2 sm:gap-3" style="--reveal-delay: 80ms;">
+              <div class="pt-1.5 text-right font-serif text-lg sm:text-xl font-medium text-taupe">
+                10:30 AM
+              </div>
+              <div class="relative z-10 flex justify-center pt-1">
+                <span class="flex h-8 w-8 items-center justify-center rounded-full bg-parchment">
+                  <svg class="h-7 w-7" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <circle cx="24" cy="24" r="15" fill="#E3B5AF" />
+                    <path d="M24 10 C31 10, 37 16, 36 24 C35 32, 29 37, 22 36 C15 35, 11 28, 12 21 C13 14, 18 10, 24 10 Z" fill="#D59A93" />
+                    <path d="M24 14 C29 14, 33 18, 32 24 C31 29, 27 33, 22 32 C17 31, 15 26, 16 21 C17 16, 20 14, 24 14 Z" fill="#E9C2BC" />
+                    <path d="M24 17 C27 17, 30 20, 29 24 C28 27, 25 29, 22 28 C19 27, 18 24, 19 21 C20 18, 22 17, 24 17 Z" fill="#C48079" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-left">
+                <p class="font-mm text-sm sm:text-[15px] font-medium leading-relaxed text-taupe">
+                  သံဃာတော်များအား ဆွမ်းဆက်ကပ်လှူဒါန်းခြင်း
+                </p>
+                <p class="mt-0.5 font-serif text-lg italic text-gold">
+                  Offering of Alms to the Sangha
+                </p>
+              </div>
+            </li>
+
+            <!-- 11:30 AM: Lunch Reception -->
+            <li class="reveal-item relative grid grid-cols-[70px_28px_1fr] sm:grid-cols-[84px_32px_1fr] items-start gap-2 sm:gap-3" style="--reveal-delay: 170ms;">
+              <div class="pt-1.5 text-right font-serif text-lg sm:text-xl font-medium text-taupe">
+                11:30 AM
+              </div>
+              <div class="relative z-10 flex justify-center pt-3">
+                <span class="h-3 w-3 rotate-45 bg-gold shadow-sm ring-4 ring-parchment"></span>
+              </div>
+              <div class="text-left">
+                <p class="font-mm text-sm sm:text-[15px] font-medium leading-relaxed text-taupe">
+                  ဧည့်သည်တော်များအား နေ့လယ်စာဖြင့် တည်ခင်းဧည့်ခံခြင်း
+                </p>
+                <p class="mt-0.5 font-serif text-lg italic text-gold">
+                  Lunch Reception
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <svg class="torn-edge-bottom" viewBox="0 0 600 24" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          d="M0,0 L0,11 L30,16 L60,8 L90,15 L120,9 L150,17 L180,8 L210,15 L240,9 L270,17 L300,8 L330,15 L360,9 L390,16 L420,8 L450,15 L480,9 L510,17 L540,8 L572,15 L600,10 L600,0 Z"
+          fill="#F3EAD8"
+        />
+      </svg>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         6. LOCATION SECTION (COPY ADDRESS BUTTON + TOAST)
+         ------------------------------------------------------------------- -->
+    <section aria-labelledby="location-heading" class="reveal-item px-4 py-2 text-center">
+      <h2 id="location-heading" class="font-script text-4xl sm:text-5xl text-gold">
+        Location
+      </h2>
+
+      <p class="mt-4 font-serif text-2xl sm:text-[26px] font-medium text-taupe">
+        Birmingham Buddhist Vihara
+      </p>
+      <p class="mt-1.5 font-serif text-lg text-taupe/85">
+        29, 31 Osler St, Birmingham, B16 9EU
+      </p>
+
+      <div class="mt-6 flex flex-col items-center gap-2.5">
+        <button
+          id="copy-address-btn"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-goldLight/60 bg-crimson px-7 py-3 font-serif text-base font-medium tracking-wide text-ivory shadow-md transition hover:bg-maroonDeep active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-gold"
+        >
+          <svg class="h-4 w-4 text-goldLight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+          </svg>
+          <span>Copy Address</span>
+        </button>
+
+        <span
+          id="copy-toast"
+          role="status"
+          aria-live="polite"
+          class="hidden rounded-full border border-gold/40 bg-cream px-4 py-1 text-xs font-medium text-crimson shadow-sm"
+        >
+          Copied!
+        </span>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         8. CONFIRM YOUR ATTENDANCE (WAX SEAL RSVP TRIGGER)
+         (Note: Dress Code & Gift Preference intentionally omitted)
+         ------------------------------------------------------------------- -->
+    <section aria-labelledby="rsvp-section-heading" class="pt-4 pb-2 text-center">
+      <h2 id="rsvp-section-heading" class="reveal-item font-script text-4xl sm:text-5xl text-gold">
+        Confirm Your Attendance
+      </h2>
+
+      <p
+        class="reveal-item mx-auto mt-3 max-w-xs font-serif text-lg sm:text-[19px] leading-relaxed text-taupe"
+        style="--reveal-delay: 80ms;"
+      >
+        To help us prepare for a joyful celebration, kindly confirm your attendance.
+      </p>
+
+      <div class="reveal-item mt-8 flex flex-col items-center" style="--reveal-delay: 160ms;">
+        <button
+          type="button"
+          data-open-rsvp
+          aria-label="Open RSVP attendance confirmation form"
+          class="group flex flex-col items-center focus:outline-none"
+        >
+          <span class="wax-seal-btn h-28 w-28 group-hover:scale-105 group-active:scale-95">
+            <span class="wax-seal-inner-ring flex h-[86px] w-[86px] flex-col items-center justify-center rounded-full px-2">
+              <span class="gold-emboss-text font-serif text-xl font-semibold tracking-[0.14em]">
+                RSVP
+              </span>
+              <svg class="mt-1 h-2.5 w-12 text-goldLight" viewBox="0 0 60 12" fill="none" aria-hidden="true">
+                <path
+                  d="M4 6 C14 6, 18 2, 24 6 C27 8, 29 9, 30 10 C31 9, 33 8, 36 6 C42 2, 46 6, 56 6"
+                  stroke="currentColor"
+                  stroke-width="1.2"
+                  stroke-linecap="round"
+                />
+                <circle cx="30" cy="4" r="1.5" fill="currentColor" />
+              </svg>
+            </span>
+          </span>
+
+          <svg
+            class="chevron-float mt-5 h-4 w-4 text-gold"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M6 15l6-6 6 6" />
+          </svg>
+          <span class="mt-1 font-script text-2xl sm:text-3xl text-gold transition group-hover:text-taupe">
+            Click to open
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         9. CLOSING & COUPLE PHOTO SECTION
+         ------------------------------------------------------------------- -->
+    <section aria-labelledby="closing-heading" class="pt-4 text-center">
+      <div class="relative mx-auto max-w-md overflow-hidden rounded-3xl bg-gradient-to-b from-ivory via-cream/70 to-parchment/70 pt-8 shadow-sm border border-gold/25">
+        <h2 id="closing-heading" class="reveal-item font-script text-4xl sm:text-5xl text-gold">
+          Hope to see you there
+        </h2>
+        <p class="reveal-item mt-2 font-serif text-xl sm:text-2xl italic text-taupe" style="--reveal-delay: 90ms;">
+          Thank you
+        </p>
+
+        <!-- Couple Portrait Container with Rose/Gold Floral Corner Frame -->
+        <div class="reveal-item relative mt-6" style="--reveal-delay: 160ms;">
+          <img
+            src="image_2be7b5.jpg"
+            alt="Dr Kyaw Zeya and Dr Khin Sandar Win"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x1000/F3EAD8/5A4A3A?text=Dr+Kyaw+Zeya+%26+Dr+Khin+Sandar+Win';"
+            class="mx-auto block h-auto w-full max-w-full object-cover"
+          />
+
+          <!-- Bottom-Left Rose & Gold Floral Corner SVG -->
+          <svg
+            class="pointer-events-none absolute -bottom-2 -left-2 z-20 h-36 w-36 sm:h-44 sm:w-44"
+            viewBox="0 0 220 220"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path d="M24 64 C 22 118, 28 164, 42 204" stroke="#7E9169" stroke-width="2" stroke-linecap="round" />
+            <path d="M36 188 C 82 194, 128 196, 174 202" stroke="#C5A255" stroke-width="1.6" stroke-linecap="round" />
+            <ellipse cx="22" cy="86" rx="14" ry="6" transform="rotate(-52 22 86)" fill="#8C9E75" opacity="0.9" />
+            <ellipse cx="38" cy="108" rx="14" ry="6" transform="rotate(38 38 108)" fill="#9EB087" opacity="0.88" />
+            <ellipse cx="114" cy="186" rx="15" ry="6" transform="rotate(-22 114 186)" fill="#8C9E75" opacity="0.9" />
+            <g transform="translate(36, 146)">
+              <circle cx="0" cy="0" r="26" fill="#F4EAE0" />
+              <circle cx="-4" cy="2" r="20" fill="#E7D6C4" />
+              <circle cx="3" cy="-3" r="14" fill="#FAF5EB" />
+              <circle cx="0" cy="0" r="7" fill="#C5A255" opacity="0.6" />
+            </g>
+            <g transform="translate(68, 184)">
+              <circle cx="0" cy="0" r="30" fill="#E9C2BA" />
+              <circle cx="-4" cy="-3" r="22" fill="#F5EAE1" />
+              <circle cx="3" cy="2" r="16" fill="#DDA49C" />
+              <circle cx="0" cy="0" r="6" fill="#C4827A" />
+            </g>
+          </svg>
+
+          <!-- Bottom-Right Rose & Gold Floral Corner SVG (Mirrored) -->
+          <svg
+            class="pointer-events-none absolute -bottom-2 -right-2 z-20 h-36 w-36 sm:h-44 sm:w-44 scale-x-[-1]"
+            viewBox="0 0 220 220"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path d="M24 64 C 22 118, 28 164, 42 204" stroke="#7E9169" stroke-width="2" stroke-linecap="round" />
+            <path d="M36 188 C 82 194, 128 196, 174 202" stroke="#C5A255" stroke-width="1.6" stroke-linecap="round" />
+            <ellipse cx="22" cy="86" rx="14" ry="6" transform="rotate(-52 22 86)" fill="#8C9E75" opacity="0.9" />
+            <ellipse cx="38" cy="108" rx="14" ry="6" transform="rotate(38 38 108)" fill="#9EB087" opacity="0.88" />
+            <ellipse cx="114" cy="186" rx="15" ry="6" transform="rotate(-22 114 186)" fill="#8C9E75" opacity="0.9" />
+            <g transform="translate(36, 146)">
+              <circle cx="0" cy="0" r="26" fill="#F4EAE0" />
+              <circle cx="-4" cy="2" r="20" fill="#E7D6C4" />
+              <circle cx="3" cy="-3" r="14" fill="#FAF5EB" />
+              <circle cx="0" cy="0" r="7" fill="#C5A255" opacity="0.6" />
+            </g>
+            <g transform="translate(68, 184)">
+              <circle cx="0" cy="0" r="30" fill="#E9C2BA" />
+              <circle cx="-4" cy="-3" r="22" fill="#F5EAE1" />
+              <circle cx="3" cy="2" r="16" fill="#DDA49C" />
+              <circle cx="0" cy="0" r="6" fill="#C4827A" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <!-- Floating Deep-Burgundy Music Play/Pause Button -->
+  <button
+    id="audio-toggle"
+    type="button"
+    aria-label="Play ambient chime melody"
+    aria-pressed="false"
+    class="fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-crimson text-ivory shadow-xl ring-2 ring-ivory/90 transition hover:bg-maroonDeep active:scale-95 focus:outline-none focus:ring-2 focus:ring-gold"
+  >
+    <svg id="icon-play" class="ml-0.5 h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z" />
+    </svg>
+    <svg id="icon-pause" class="hidden h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M7 5a1 1 0 0 1 1-1h2.5a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V5Zm6.5 0a1 1 0 0 1 1-1H17a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-2.5a1 1 0 0 1-1-1V5Z" />
+    </svg>
+  </button>
+
+  <!-- =====================================================================
+       RSVP MODAL (ONLY TWO INPUTS: NAME & NUMBER OF GUESTS)
+       ===================================================================== -->
+  <div
+    id="rsvp-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="rsvp-modal-title"
+    class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-[#2A1D16]/65 backdrop-blur-[2px] p-0 sm:p-4"
+  >
+    <div class="relative w-full max-w-md overflow-hidden rounded-t-3xl sm:rounded-3xl border border-gold/35 bg-ivory text-taupe shadow-2xl">
+      <div class="flex items-center justify-between bg-maroonDeep px-5 py-3 text-ivory">
+        <span class="font-script text-2xl text-goldLight">RSVP</span>
+        <button
+          id="close-rsvp"
+          type="button"
+          aria-label="Close RSVP form"
+          class="flex h-9 w-9 items-center justify-center rounded-full text-ivory/90 transition hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-gold"
+        >
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="px-6 pt-6 pb-8">
+        <h2 id="rsvp-modal-title" class="text-center font-serif text-3xl font-normal text-taupe">
+          Confirm Your Attendance
+        </h2>
+
+        <!-- Inline validation error box -->
+        <div
+          id="rsvp-error"
+          role="alert"
+          class="mt-4 hidden rounded-xl border border-crimson/35 bg-crimson/10 px-4 py-2.5 text-sm text-crimson"
+        ></div>
+
+        <!-- Two-field RSVP Form -->
+        <form id="rsvp-form" class="mt-6 space-y-5" novalidate>
+          <div>
+            <label for="guest-name" class="block text-base font-medium text-taupe">
+              Your name
+            </label>
+            <input
+              id="guest-name"
+              name="guestName"
+              type="text"
+              required
+              autocomplete="name"
+              placeholder="Full name"
+              class="mt-2 w-full rounded-xl border border-gold/45 bg-white px-4 py-3 text-base text-taupe placeholder:text-taupe/45 focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/15"
+            />
+          </div>
+
+          <div>
+            <label for="guest-count" class="block text-base font-medium text-taupe">
+              Number of Guests Attending
+            </label>
+            <input
+              id="guest-count"
+              name="guestCount"
+              type="number"
+              min="1"
+              required
+              inputmode="numeric"
+              placeholder="e.g. 2"
+              class="mt-2 w-full rounded-xl border border-gold/45 bg-white px-4 py-3 text-base text-taupe placeholder:text-taupe/45 focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/15"
+            />
+          </div>
+
+          <button
+            type="submit"
+            class="w-full rounded-full bg-crimson px-6 py-3.5 font-serif text-base font-medium tracking-wide text-ivory shadow-sm transition hover:bg-maroonDeep active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-gold"
+          >
+            Submit RSVP
+          </button>
+        </form>
+
+        <!-- Confirmation Message -->
+        <div id="rsvp-confirmation" class="mt-6 hidden space-y-5 text-center">
+          <div class="rounded-2xl border border-gold/40 bg-white p-6">
+            <p id="rsvp-confirm-text" class="font-serif text-xl leading-relaxed text-taupe"></p>
+          </div>
+          <button
+            id="rsvp-done-btn"
+            type="button"
+            class="w-full rounded-full border border-gold/55 bg-parchment px-6 py-3 font-serif text-base font-medium text-taupe transition hover:bg-cream"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT: 3D ENVELOPE, SCROLL REVEAL, COUNTDOWN, COPY ADDRESS,
+                   TWO-FIELD RSVP MODAL & AMBIENT CHIME AUDIO
+       ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* 1. Interactive 3D Envelope Open & Close */
+      const envelopeStage = document.getElementById('envelope-stage');
+      const envelopeTrigger = document.getElementById('envelope-trigger');
+      const topFlap = document.getElementById('envelope-top-flap');
+      const waxSeal = document.getElementById('envelope-wax-seal');
+      const envelopePrompt = document.getElementById('envelope-prompt');
+      const closeEnvelopeButtons = document.querySelectorAll('[data-close-envelope]');
+
+      let envelopeBusy = false;
+      let revealTimer = null;
+
+      function triggerScrollReveals() {
+        const items = document.querySelectorAll('.reveal-item');
+        if (!('IntersectionObserver' in window)) {
+          items.forEach(function (el) { el.classList.add('is-visible'); });
+          return;
+        }
+        const observer = new IntersectionObserver(
+          function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -20px 0px' }
+        );
+        items.forEach(function (el) { observer.observe(el); });
+      }
+
+      function openEnvelope() {
+        if (envelopeBusy) return;
+        envelopeBusy = true;
+        waxSeal.classList.add('opacity-0', 'scale-75', '-translate-y-10');
+        envelopePrompt.classList.add('opacity-0');
+        topFlap.style.transform = 'rotateX(180deg)';
+
+        revealTimer = setTimeout(function () {
+          envelopeStage.classList.add('opacity-0', 'pointer-events-none', 'scale-[1.03]');
+          document.body.classList.remove('overflow-hidden');
+          envelopeBusy = false;
+          triggerScrollReveals();
+        }, 820);
+      }
+
+      function closeEnvelope() {
+        clearTimeout(revealTimer);
+        envelopeBusy = false;
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        envelopeStage.classList.remove('opacity-0', 'pointer-events-none', 'scale-[1.03]');
+        document.body.classList.add('overflow-hidden');
+
+        setTimeout(function () {
+          topFlap.style.transform = 'rotateX(0deg)';
+          waxSeal.classList.remove('opacity-0', 'scale-75', '-translate-y-10');
+          envelopePrompt.classList.remove('opacity-0');
+        }, 160);
+      }
+
+      document.body.classList.add('overflow-hidden');
+      envelopeTrigger.addEventListener('click', openEnvelope);
+      closeEnvelopeButtons.forEach(function (btn) {
+        btn.addEventListener('click', closeEnvelope);
+      });
+
+      /* 2. Live Countdown to February 27, 2027 10:30 AM GMT */
+      const targetTimestamp = new Date('2027-02-27T10:30:00Z').getTime();
+      const daysEl = document.getElementById('cd-days');
+      const hoursEl = document.getElementById('cd-hours');
+      const minutesEl = document.getElementById('cd-minutes');
+      const secondsEl = document.getElementById('cd-seconds');
+      const countdownNoteEl = document.getElementById('countdown-note');
+
+      function padTwo(n) {
+        return String(Math.max(0, n)).padStart(2, '0');
+      }
+
+      function updateCountdown() {
+        const diff = targetTimestamp - Date.now();
+        if (diff <= 0) {
+          daysEl.textContent = '00';
+          hoursEl.textContent = '00';
+          minutesEl.textContent = '00';
+          secondsEl.textContent = '00';
+          countdownNoteEl.textContent = 'Today is the celebration!';
+          return;
+        }
+        daysEl.textContent = padTwo(Math.floor(diff / 86400000));
+        hoursEl.textContent = padTwo(Math.floor((diff / 3600000) % 24));
+        minutesEl.textContent = padTwo(Math.floor((diff / 60000) % 60));
+        secondsEl.textContent = padTwo(Math.floor((diff / 1000) % 60));
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      /* 3. Copy Address Button (document.execCommand fallback for iframe safety) */
+      const copyBtn = document.getElementById('copy-address-btn');
+      const copyToast = document.getElementById('copy-toast');
+      const venueAddress = '29, 31 Osler St, Birmingham, B16 9EU';
+
+      copyBtn.addEventListener('click', function () {
+        let copied = false;
+        try {
+          const tempInput = document.createElement('textarea');
+          tempInput.value = venueAddress;
+          tempInput.setAttribute('readonly', '');
+          tempInput.style.position = 'fixed';
+          tempInput.style.opacity = '0';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          copied = document.execCommand('copy');
+          document.body.removeChild(tempInput);
+        } catch (err) {
+          copied = false;
+        }
+
+        if (!copied && navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(venueAddress).catch(function () {});
+        }
+
+        copyToast.textContent = 'Copied!';
+        copyToast.classList.remove('hidden');
+        clearTimeout(copyBtn._toastTimer);
+        copyBtn._toastTimer = setTimeout(function () {
+          copyToast.classList.add('hidden');
+        }, 2200);
+      });
+
+      /* 4. Streamlined Two-Field RSVP Modal */
+      const rsvpModal = document.getElementById('rsvp-modal');
+      const openRsvpButtons = document.querySelectorAll('[data-open-rsvp]');
+      const closeRsvpBtn = document.getElementById('close-rsvp');
+      const rsvpDoneBtn = document.getElementById('rsvp-done-btn');
+      const rsvpForm = document.getElementById('rsvp-form');
+      const rsvpError = document.getElementById('rsvp-error');
+      const rsvpConfirmation = document.getElementById('rsvp-confirmation');
+      const rsvpConfirmText = document.getElementById('rsvp-confirm-text');
+      const guestNameInput = document.getElementById('guest-name');
+      const guestCountInput = document.getElementById('guest-count');
+
+      function openModal() {
+        rsvpError.classList.add('hidden');
+        rsvpForm.classList.remove('hidden');
+        rsvpConfirmation.classList.add('hidden');
+        rsvpModal.classList.remove('hidden');
+        rsvpModal.classList.add('flex');
+        document.body.classList.add('overflow-hidden');
+        setTimeout(function () { guestNameInput.focus(); }, 60);
+      }
+
+      function closeModal() {
+        rsvpModal.classList.add('hidden');
+        rsvpModal.classList.remove('flex');
+        document.body.classList.remove('overflow-hidden');
+      }
+
+      openRsvpButtons.forEach(function (btn) {
+        btn.addEventListener('click', openModal);
+      });
+      closeRsvpBtn.addEventListener('click', closeModal);
+      rsvpDoneBtn.addEventListener('click', closeModal);
+      rsvpModal.addEventListener('click', function (e) {
+        if (e.target === rsvpModal) closeModal();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !rsvpModal.classList.contains('hidden')) {
+          closeModal();
+        }
+      });
+
+      rsvpForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        rsvpError.classList.add('hidden');
+
+        const name = guestNameInput.value.trim();
+        const count = parseInt(guestCountInput.value, 10);
+
+        if (!name) {
+          rsvpError.textContent = 'Please enter your name.';
+          rsvpError.classList.remove('hidden');
+          guestNameInput.focus();
+          return;
+        }
+
+        if (!count || count < 1) {
+          rsvpError.textContent = 'Please enter a valid number of guests (at least 1).';
+          rsvpError.classList.remove('hidden');
+          guestCountInput.focus();
+          return;
+        }
+
+        rsvpConfirmText.textContent =
+          'Thank you, ' + name + '! We look forward to welcoming ' + count + ' guest(s).';
+        rsvpForm.classList.add('hidden');
+        rsvpConfirmation.classList.remove('hidden');
+      });
+
+      /* 5. Gentle Ambient Chime Loop (Web Audio API) */
+      const audioToggle = document.getElementById('audio-toggle');
+      const iconPlay = document.getElementById('icon-play');
+      const iconPause = document.getElementById('icon-pause');
+
+      let audioCtx = null;
+      let masterGain = null;
+      let chimeTimer = null;
+      let isPlaying = false;
+      let noteIndex = 0;
+
+      const chimeNotes = [523.25, 659.25, 783.99, 659.25, 587.33, 698.46, 880.0, 698.46];
+
+      function playChime() {
+        if (!audioCtx || !masterGain || !isPlaying) return;
+        const now = audioCtx.currentTime;
+        const freq = chimeNotes[noteIndex % chimeNotes.length];
+        noteIndex += 1;
+
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(0.09, now + 0.04);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.8);
+
+        osc.connect(gain);
+        gain.connect(masterGain);
+        osc.start(now);
+        osc.stop(now + 1.85);
+      }
+
+      audioToggle.addEventListener('click', function () {
+        try {
+          if (!isPlaying) {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (!AudioCtx) return;
+            if (!audioCtx) {
+              audioCtx = new AudioCtx();
+              masterGain = audioCtx.createGain();
+              masterGain.gain.setValueAtTime(0.45, audioCtx.currentTime);
+              masterGain.connect(audioCtx.destination);
+            }
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+            isPlaying = true;
+            iconPlay.classList.add('hidden');
+            iconPause.classList.remove('hidden');
+            audioToggle.setAttribute('aria-pressed', 'true');
+            playChime();
+            chimeTimer = setInterval(playChime, 950);
+          } else {
+            isPlaying = false;
+            clearInterval(chimeTimer);
+            chimeTimer = null;
+            iconPlay.classList.remove('hidden');
+            iconPause.classList.add('hidden');
+            audioToggle.setAttribute('aria-pressed', 'false');
+          }
+        } catch (err) {
+          isPlaying = false;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
