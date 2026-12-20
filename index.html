@@ -1102,27 +1102,26 @@
         e.preventDefault();
         rsvpError.classList.add('hidden');
 
-        const name = guestNameInput.value.trim();
-        const count = parseInt(guestCountInput.value, 10);
-
-        if (!name) {
-          rsvpError.textContent = 'Please enter your name.';
+        const formData = new FormData(rsvpForm);
+    fetch('https://formspree.io/f/mbgyzdpw', {
+      method: 'POST',
+      body: formData,
+      headers: { 'Accept': 'application/json' }
+    })
+      .then(function (res) {
+        if (res.ok) {
+          rsvpForm.reset();
+          rsvpForm.classList.add('hidden');
+          rsvpConfirmation.classList.remove('hidden');
+        } else {
+          rsvpError.textContent = 'Submit failed. Please try again.';
           rsvpError.classList.remove('hidden');
-          guestNameInput.focus();
-          return;
         }
-
-        if (!count || count < 1) {
-          rsvpError.textContent = 'Please enter a valid number of guests (at least 1).';
-          rsvpError.classList.remove('hidden');
-          guestCountInput.focus();
-          return;
-        }
-
-        rsvpConfirmText.textContent =
-          'Thank you, ' + name + '! We look forward to welcoming ' + count + ' guest(s).';
-        rsvpForm.classList.add('hidden');
-        rsvpConfirmation.classList.remove('hidden');
+      })
+      .catch(function () {
+        rsvpError.textContent = 'Network error. Please try again.';
+        rsvpError.classList.remove('hidden');
+      });
       });
 
       /* 5. Gentle Ambient Chime Loop (Web Audio API) */
