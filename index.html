@@ -215,9 +215,7 @@
       <div
         class="absolute inset-x-4 top-5 bottom-5 flex flex-col items-center justify-start rounded-sm bg-parchment pt-10 px-6 text-center shadow-inner"
       >
-        <p class="font-mm text-sm text-gold">မင်္ဂလာဦးဆွမ်းကပ်အလှူ</p>
-        <p class="mt-1 font-script text-3xl text-gold">Dr Kyaw Zeya &amp; Dr Khin Sandar Win</p>
-        <p class="mt-1 text-xs uppercase tracking-[0.22em] text-taupe/75">27.2.2027</p>
+       
       </div>
 
       <!-- Left & Right Triangular Folds -->
@@ -865,6 +863,19 @@
               class="mt-2 w-full rounded-xl border border-gold/45 bg-white px-4 py-3 text-base text-taupe placeholder:text-taupe/45 focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/15"
             />
           </div>
+          <div>
+  <p class="block text-base font-medium text-taupe">Will you be attending?</p>
+  <div class="mt-2 space-y-2">
+    <label class="flex items-center gap-2 text-sm text-taupe">
+      <input type="radio" name="attendance" value="Accepts with pleasure" required class="accent-crimson" />
+      <span>Accepts with pleasure</span>
+    </label>
+    <label class="flex items-center gap-2 text-sm text-taupe">
+      <input type="radio" name="attendance" value="Declines with regret" class="accent-crimson" />
+      <span>Declines with regret</span>
+    </label>
+  </div>
+</div>
 
           <div>
             <label for="guest-count" class="block text-base font-medium text-taupe">
